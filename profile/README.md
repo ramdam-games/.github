@@ -6,16 +6,16 @@ A one-person independent game studio in France. Two games so far, each with its 
 
 **Website: [ramdam-games.github.io](https://ramdam-games.github.io/)**
 
-## La Fourrière
+## Who Let the Zoo Out
 
-[![Bernard the gorilla in front of the town hall on the day of the village fair](https://raw.githubusercontent.com/ramdam-games/.github/main/profile/media/fourriere_mairie.jpg)](https://ramdam-games.github.io/jeux/la-fourriere/)
+[![Bernard the gorilla in front of the town hall on the day of the village fair](https://raw.githubusercontent.com/ramdam-games/.github/main/profile/media/fourriere_mairie.jpg)](https://ramdam-games.github.io/jeux/who-let-the-zoo-out/)
 
 The municipal zoo of Poulaillac emptied during the village fair. There is a llama in the housing estate, an ostrich at the market and a gorilla on the roof of the town hall. Sentenced to community service at the pound, you catch them all, alone or with up to three friends online. You start on foot with a landing net and end up with a dart rifle, a lasso and a van held together with tape.
 
-[![The town centre on market day](https://raw.githubusercontent.com/ramdam-games/.github/main/profile/media/fourriere_fete.jpg)](https://ramdam-games.github.io/jeux/la-fourriere/)
-[![The frying pan, sold in the countryside shop](https://raw.githubusercontent.com/ramdam-games/.github/main/profile/media/fourriere_poele.jpg)](https://ramdam-games.github.io/jeux/la-fourriere/)
+[![The town centre on market day](https://raw.githubusercontent.com/ramdam-games/.github/main/profile/media/fourriere_fete.jpg)](https://ramdam-games.github.io/jeux/who-let-the-zoo-out/)
+[![The frying pan, sold in the countryside shop](https://raw.githubusercontent.com/ramdam-games/.github/main/profile/media/fourriere_poele.jpg)](https://ramdam-games.github.io/jeux/who-let-the-zoo-out/)
 
-In development for PC, made with Unity. [Game page](https://ramdam-games.github.io/jeux/la-fourriere/) and [development journal](https://ramdam-games.github.io/jeux/la-fourriere/journal.html).
+In development for PC, made with Unity. [Game page](https://ramdam-games.github.io/jeux/la-fourriere/) and [development journal](https://ramdam-games.github.io/jeux/who-let-the-zoo-out/journal.html).
 
 ## Bloomstead
 
